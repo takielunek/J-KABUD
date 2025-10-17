@@ -1,0 +1,19 @@
+  .option-button {
+    padding: 6px 15px;
+    border: 3px solid #8bc34c;
+    background-color: #fff;
+    cursor: pointer;
+    color: #273a3f;
+  }
+  
+  .option-button:hover {
+    border: 3px solid #8bc34c;
+    background-color: #f0f0f0;
+  }
+  
+  .option-button.active {
+    background-color: #8bc34c;
+    color: #fff;
+    border-color: #8bc34c;
+  }
+  

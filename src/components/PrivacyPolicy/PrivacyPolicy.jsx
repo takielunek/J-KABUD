@@ -1,0 +1,120 @@
+import { FaSquareFull } from "react-icons/fa";
+
+const PrivacyPolicy = () => {
+  const styles = {
+    section: "my-[10px] xs:my-[20px]",
+    header: "text-[20px] xs:text-[30px] font-semibold",
+    subheading:
+      "text-white font-montserrat text-[14px] xs:text-[18px] mb-[20px]",
+    headerBox: "padding text-white font-raleway text-center py-[50px]",
+    separator: "w-[200px] h-[2px] bg-green my-[30px] mx-auto",
+    title:
+      "text-[14px] xs:text-[16px] text-white font-montserrat font-semibold my-[5px]",
+    paragraph: "text-[14px] text-white font-montserrat ml-[15px]",
+    bullet:
+      "text-green mt-[6px] xs:mt-[4px] mr-[10px] xs:mr-[15px] h-[7px] xs:h-[8px] w-[7px] xs:w-[8px] shrink-0",
+    wrapper: "wrapper padding pb-[50px] xs:pb-[80px]",
+  };
+
+  const rights = [
+    "dostępu do swoich danych osobowych,",
+    "sprostowania danych,",
+    "usunięcia lub ograniczenia przetwarzania danych,",
+    "ograniczenia przetwarzania,",
+    "przenoszenia danych,",
+    "wniesienia sprzeciwu wobec przetwarzania danych,",
+    "cofnięcia zgody na przetwarzanie danych w dowolnym momencie,",
+    "wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (PUODO).",
+  ];
+
+  const sections = [
+    {
+      title: "1. Administrator danych osobowych",
+      content: [
+        "Administratorem danych osobowych jest Karolina Jesionek przedsiębiorca wpisany do Centralnej Informacji i Ewidencji o Działalności Gospodarczej pod firmą: J-KA BUD NIP: .",
+      ],
+    },
+    {
+      title: "2. Zakres i cel przetwarzania danych",
+      content: [
+        "Za pośrednictwem formularza kontaktowego zbierane są następujące dane osobowe: imię, adres e-mail, numer telefonu oraz treść wiadomości. Dane te są przetwarzane wyłącznie w celu nawiązania kontaktu, udzielenia odpowiedzi na zapytanie lub podjęcia współpracy.",
+        "Strona korzysta również z niezbędnych plików cookies, które zapewniają jej prawidłowe działanie. Nie stosujemy cookies analitycznych ani marketingowych. Szczegółowe informacje znajdują się w Polityce Cookies dostępnej na stronie.",
+      ],
+    },
+    {
+      title: "3. Podstawa prawna przetwarzania danych",
+      content: [
+        "Podstawą prawną przetwarzania danych jest art. 6 ust. 1 lit. a RODO - zgoda osoby, której dane dotyczą, wyrażona poprzez dobrowolne przesłanie formularza kontaktowego.",
+      ],
+    },
+    {
+      title: "4. Przekazywanie danych",
+      content: [
+        "Dane osobowe są przesyłane i przechowywane na skrzynce e-mail, obsługiwanej przez usługę Gmail oraz mogą być przetwarzane przez usługę EmailJS, umożliwiającą obsługę formularza kontaktowego.",
+      ],
+    },
+    {
+      title: "5. Okres przechowywania danych",
+      content: [
+        "Dane osobowe będą przechowywane do momentu ich usunięcia przez Administratora. Z uwagi na specyfikę usługi dane nie są usuwane automatycznie.",
+      ],
+    },
+    {
+      title: "6. Prawa osób, których dane dotyczą",
+      content: [
+        "Osobom, których dane są przetwarzane, przysługują prawa określone w RODO, w tym prawo do:",
+      ],
+      list: rights,
+    },
+    {
+      title: "7. Bezpieczeństwo danych",
+      content: [
+        "Administrator stosuje odpowiednie środki techniczne i organizacyjne mające na celu ochronę danych osobowych przed nieuprawnionym dostępem, utratą lub nieuprawnionym przetwarzaniem. Obejmuje to zabezpieczenie dostępu do skrzynki e-mail, regularne aktualizacje oprogramowania oraz wdrożenie odpowiednich procedur ochrony danych.",
+      ],
+    },
+    {
+      title: "8. Kontakt",
+      content: [
+        "Wszelkie pytania dotyczące przetwarzania danych osobowych można kierować na adres e-mail: biuro@j-kabud.pl oraz tel. 737 161 885.",
+      ],
+    },
+  ];
+
+  return (
+    <div className="py-[80px] sm:py-[100px] bg-navy">
+      <div className={styles.headerBox}>
+        <p className={styles.subheading}>polityka prywatności</p>
+        <h1 className={styles.header}>Twoja prywatność ma znaczenie</h1>
+        <div className={styles.separator} />
+      </div>
+      <div className={styles.wrapper}>
+        {sections.map((section, index) => (
+          <div key={index} className={styles.section}>
+            <h2 className={styles.title}>{section.title}</h2>
+
+            {section.content.map((text, i) => (
+              <p key={i} className={styles.paragraph}>
+                {text}
+              </p>
+            ))}
+
+            {section.list && (
+              <div className="mt-[10px] space-y-[4px] ml-[15px]">
+                {section.list.map((item, j) => (
+                  <div key={j} className="flex items-start">
+                    <FaSquareFull className={styles.bullet} />
+                    <span className="text-[14px] font-montserrat text-white leading-tight">
+                      {item}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default PrivacyPolicy;

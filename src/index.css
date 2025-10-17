@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* wrapper */
+
+.wrapper {
+  width: 100%;
+  margin: 0px auto;
+}
+
+@media (min-width: 1920px) {
+  .wrapper {
+    max-width: 1920px;
+  }
+}
+
+/* padding  */
+
+.padding {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+@media (min-width: 500px) { 
+  .padding {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+}
+
+@media (min-width: 993px) {
+  .padding {
+    padding-left: 120px;
+    padding-right: 120px;
+  }
+}
+
+@media (min-width: 1500px) { 
+  .padding {
+    padding-left: 200px;
+    padding-right: 200px;
+  }
+}
+
+@media (min-width: 1700px) { 
+  .padding {
+    padding-left: 300px;
+    padding-right: 300px;
+  }
+}
+
+/* animation */
+
+.underline-hover {
+color: #000000;
+}
+
+.underline-hover:hover {
+color: #8bc34c;
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px white inset !important;
+}
