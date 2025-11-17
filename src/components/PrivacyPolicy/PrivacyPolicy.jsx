@@ -31,7 +31,7 @@ const PrivacyPolicy = () => {
     {
       title: "1. Administrator danych osobowych",
       content: [
-        "Administratorem danych osobowych jest Karolina Jesionek przedsiębiorca wpisany do Centralnej Informacji i Ewidencji o Działalności Gospodarczej pod firmą: J-KA BUD NIP: .",
+        "Administratorem danych osobowych jest Karolina Jesionek.",
       ],
     },
     {

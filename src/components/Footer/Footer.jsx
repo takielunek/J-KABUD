@@ -71,8 +71,6 @@ const Footer = () => {
                 biuro@j-kabud.com
               </a>
             </div>
-            <p className={`${text}`}>NIP : </p>
-            <p className={`${text}`}>REGON : </p>
           </div>
           <div className={`${columns}`}>
             <Link className={`${text} hover:text-green`} to="/">

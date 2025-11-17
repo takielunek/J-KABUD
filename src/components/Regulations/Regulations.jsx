@@ -22,8 +22,8 @@ const Regulations = () => {
     {
       title: "1. Postanowienia ogólne",
       content: [
-        "1.1. Właścicielem strony internetowej www.j-kabud.pl jest firma J-KA BUD, prowadzona przez Karolinę Jesionek.",
-        "1.2. Kontakt z firmą możliwy jest pod numerem tel. 737 161 885 lub e-mailem: biuro@j-kabud.pl.",
+        "1.1. Właścicielem strony internetowej www.j-kabud.pl jest Karolina Jesionek.",
+        "1.2. Kontakt możliwy jest pod numerem tel. 737 161 885 lub e-mailem: biuro@j-kabud.pl.",
         "1.3. Regulamin określa zasady korzystania ze strony oraz przedstawia ogólne warunki świadczenia usług.",
       ],
     },
@@ -60,14 +60,14 @@ const Regulations = () => {
     {
       title: "5. Odpowiedzialność",
       content: [
-        "5.1. Firma J-KA BUD nie ponosi odpowiedzialności za decyzje podjęte przez użytkowników na podstawie treści zamieszczonych na stronie.",
+        "5.1. J-KA BUD nie ponosi odpowiedzialności za decyzje podjęte przez użytkowników na podstawie treści zamieszczonych na stronie.",
         "5.2. Informacje zawarte na stronie mają charakter poglądowy i nie stanowią oferty w rozumieniu Kodeksu cywilnego.",
       ],
     },
     {
       title: "6. Zmiany regulaminu",
       content: [
-        "6.1. Firma J-KA BUD zastrzega sobie prawo do zmiany niniejszego regulaminu.",
+        "6.1. J-KA BUD zastrzega sobie prawo do zmiany niniejszego regulaminu.",
         "6.2. Zmiany obowiązują od momentu opublikowania ich na stronie internetowej.",
       ],
     },

@@ -122,37 +122,39 @@ const Docs = () => {
       {/* Modal */}
       {selectedDoc && (
         <div
-          className="fixed inset-0 z-50 bg-black bg-opacity-80 flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-black bg-opacity-70 flex items-center justify-center p-4"
           onClick={handleCloseModal}
         >
           <div
-            className="relative w-[90vw] max-h-[90vh] overflow-y-auto bg-white px-[10px] xs:px-[20px] pt-[10px] pb-[30px]"
+            className="relative w-[90vw] max-h-[90vh] overflow-y-auto px-[10px] xs:px-[20px] pt-[10px] pb-[30px] bg-whiteHover bg-opacity-85"
             onClick={(e) => e.stopPropagation()}
           >
-            <button
-              className="sticky top-0 xs:left-[30px] text-black text-[30px] xs:text-[45px] font-bold hover:text-greenHover"
-              onClick={handleCloseModal}
-            >
-              ×
-            </button>
+            <div className="relative z-10">
+              <button
+                className="sticky top-0 xs:left-[30px] text-greenHover text-[30px] xs:text-[45px] font-bold hover:text-black"
+                onClick={handleCloseModal}
+              >
+                ×
+              </button>
 
-            <div className="flex flex-col gap-6 items-center mt-[30px]">
-              {selectedDoc.fullPages.map((page, idx) => (
-                <img
-                  key={idx}
-                  src={page}
-                  alt={`Strona ${idx + 1} - ${selectedDoc.title}`}
-                  className="max-h-[120vh] object-contain"
-                />
-              ))}
+              <div className="flex flex-col gap-6 items-center mt-[30px]">
+                {selectedDoc.fullPages.map((page, idx) => (
+                  <img
+                    key={idx}
+                    src={page}
+                    alt={`Strona ${idx + 1} - ${selectedDoc.title}`}
+                    className="max-h-[120vh] object-contain"
+                  />
+                ))}
+              </div>
+
+              <button
+                className="mt-6 px-8 py-2 bg-green text-white hover:bg-greenHover block mx-auto"
+                onClick={handleCloseModal}
+              >
+                Zamknij
+              </button>
             </div>
-
-            <button
-              className="mt-6 px-8 py-2 bg-green text-white hover:bg-greenHover block mx-auto"
-              onClick={handleCloseModal}
-            >
-              Zamknij
-            </button>
           </div>
         </div>
       )}

@@ -62,8 +62,6 @@ const Footer = () => {
               <TfiEmail className={`${icon}`} />
               biuro@j-kabud.com
             </a>
-            <p className={`${text}`}>NIP : </p>
-            <p className={`${text}`}>REGON : </p>
           </div>
 
           <div className={`${columns}`}>
